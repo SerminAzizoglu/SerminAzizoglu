@@ -1,16 +1,24 @@
-## Hi there 👋
+## Hi, I'm Sermin
+I am a Statistics graduate interested in data science, analytics, and finance.  
+I enjoy building projects in Python, R, and SQL, and turning data into clear insights and practical decisions.
 
-<!--
-**SerminAzizoglu/SerminAzizoglu** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## About Me
+- 🎓 BSc in Statistics
+- 📊 Interested in Data Analytics, Machine Learning, and Financial Analysis
+- 🐍 Working with Python, R, SQL, SPSS, and Tableau
+- 📈 Especially interested in customer analytics, forecasting, classification, and statistical modeling
 
-Here are some ideas to get you started:
+## Technical Skills
+- **Programming:** Python, R, SQL
+- **Analytics & ML:** Regression, Classification, Clustering, Time Series Analysis
+- **Tools:** Jupyter Notebook, VS Code, SPSS, Tableau, Excel, GitHub
+- **Libraries:** pandas, numpy, scikit-learn, matplotlib, statsmodels
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Currently Working On
+- Improving my GitHub portfolio
+- Strengthening my Python and SQL skills
+- Building data analytics and machine learning projects
+
+## Connect With Me
+- LinkedIn: https://www.linkedin.com/in/serminazizoglu/
+- Mail: azizoglusermin@gmail.com
